@@ -10,4 +10,4 @@ We present AgentSims, an easy-to-use infrastructure for researchers from all dis
 
 Researchers can build their evaluation tasks by adding agents and buildings on an interactive GUI or deploy and test new support mechanisms, i.e. memory system and planning system,  by a few lines of codes.
 
-We present a demonstration of our system on https://agentsims.com/.
+We present a demonstration of our system on https://agentsims.com/. Due to the limitations of the live demo, we have provided the full version of our sandbox in this repository. Users can follow our deployment instructions to set up the tasks they need to evaluate in our sandbox. 

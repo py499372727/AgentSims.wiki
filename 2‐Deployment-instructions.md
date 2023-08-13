@@ -119,3 +119,22 @@ python -u tick.py
 python -u mayor.py
 ```
 
+# Results
+If you are using our system for research purposes, the introduction in this chapter is indispensable.
+### Log Data
+We have logged all data from server interactions in
+```
+~/nohup.log
+```
+This data is quite comprehensive, but the data volume is large. We recommend researchers who want to develop their own evaluation metrics to find the information you need from here.
+
+### In-Output Text
+
+We have logged the input and output texts between Agents and large language models. They are stored in
+```
+~/logs/agent_name_prompt.txt
+```
+
+### Metrics
+
+We also provide some general metrics built into our system. See 3-Task Instructions for details.

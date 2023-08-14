@@ -50,7 +50,13 @@ We use Unity for client development. At the same time, we use webGL to provide a
 git clone https://github.com/py499372727/AgentSims.git
 ```
 
-# Configure the parameters 
+# Configure the parameters
+Before configuring the parameters, create the folders as follows:
+```
+mkdir snapshot
+mkdir logs
+```
+
 ### API_Key.json
 For the security of your API Key, we have not included the parameter file in git. Please create the following file
 ```
@@ -96,7 +102,9 @@ When you see
 ```
 in Server Terminal, the server has been started successfully.
 ### Run Client
-Once the server has started successfully, please launch the client. In the current version, we provide a web-based client. Please open /client/index.html in your browser.
+Once the server has started successfully, please launch the client. In the current version, we provide a web-based client. Please open ***client/index.html*** in your browser.
+
+Note: Sometimes the web client fails to open correctly. We recommend right-clicking the ***index.html*** in your python IDE and select ***open in browser***. If you are familiar with ***nginx***, that is also a great choice.
 
 When you see
 ```
@@ -105,8 +113,14 @@ somebody linked.
 in Server Terminal, the client has been started successfully.
 
 ### Create agents and buildings
-You can create agents and buildings at this point. For creation, please refer to the <a href="https://github.com/py499372727/AgentSims/wiki" title="DOCS">DOCS</a> in the wiki or Section 4.1 User Mode in our <a href="https://arxiv.org/abs/2308.04026" title="arXiv">arXiv paper</a>. 
 
+You can create agents and buildings at this point. For creation, please refer to the 3-Task Instructions in the wiki or Section 4.1 User Mode in our <a href="https://arxiv.org/abs/2308.04026" title="arXiv">arXiv paper</a>. 
+
+Note:
+1. If you enter the client and find no operation buttons on the left and right sides, please scale the browser appropriately for your system. For example, "***command***" + "+" or "-" on MacOS. If there are buttons but only the mayor or one person on the screen, try scaling the map using the button on the right side.
+2. If you enter the client and find no default agent info (Alan and pH) in the agent list on the left side, and no default building info, please check the ***Server Terminal*** for any error messages.
+3. If you enter the client and click on tick or mayor with no response, please check ***logs/tick.log*** for any related error messages. Also check if the cooldown parameter in app.json has been modified to a suitable value.
+For any other issues not mentioned, please contact us. 
 
 ### Run Simulation
 
